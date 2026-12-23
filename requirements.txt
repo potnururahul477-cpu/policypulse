@@ -1,0 +1,12 @@
+PyMuPDF
+pytest
+rapidfuzz
+sentence-transformers
+networkx
+pyvis
+google-genai
+python-dotenv
+streamlit
+plotly
+pandas
+reportlab
