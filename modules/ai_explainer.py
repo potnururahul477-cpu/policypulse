@@ -13,12 +13,24 @@ DEFAULT_MODEL = os.getenv(
 
 
 def create_gemini_client():
-    """Create a Gemini client using the API key in .env."""
+    """Create a Gemini client using local or Streamlit Cloud secrets."""
+
+    # First, check the local environment (.env)
     api_key = os.getenv("GEMINI_API_KEY")
 
+    # If not found, check Streamlit Cloud Secrets
+    if not api_key:
+        try:
+            import streamlit as st
+            api_key = st.secrets.get("GEMINI_API_KEY")
+        except Exception:
+            api_key = None
+
+    # Validate the API key
     if not api_key:
         raise ValueError(
-            "GEMINI_API_KEY is missing. Add it to your .env file."
+            "GEMINI_API_KEY is missing. Configure it in .env "
+            "or Streamlit Cloud Secrets."
         )
 
     return genai.Client(api_key=api_key)
