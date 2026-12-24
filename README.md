@@ -142,7 +142,7 @@ Prerequisites:
 
 1. Clone the repository:
 
-   git clone <YOUR_REPOSITORY_URL>
+   git clone https://policypulse-sntqsb5rbekkmwhewyybkb.streamlit.app/
    cd PolicyPulse
 
 2. Create a virtual environment:
