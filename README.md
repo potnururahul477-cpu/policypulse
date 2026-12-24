@@ -142,7 +142,7 @@ Prerequisites:
 
 1. Clone the repository:
 
-   git clone https://policypulse-sntqsb5rbekkmwhewyybkb.streamlit.app/
+   git clone https://github.com/potnururahul477-cpu/policypulse.git
 
    
    cd PolicyPulse
@@ -310,10 +310,10 @@ Built as: Hackathon prototype
 
 
 Repository:
-- https://policypulse-sntqsb5rbekkmwhewyybkb.streamlit.app/
+-  https://github.com/potnururahul477-cpu/policypulse.git
 
 Demo:
-- https://github.com/potnururahul477-cpu/policypulse.git
+- https://policypulse-sntqsb5rbekkmwhewyybkb.streamlit.app/
 
 
 DISCLAIMER
