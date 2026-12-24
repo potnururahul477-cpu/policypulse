@@ -143,9 +143,11 @@ Prerequisites:
 1. Clone the repository:
 
    git clone https://policypulse-sntqsb5rbekkmwhewyybkb.streamlit.app/
+
+   
    cd PolicyPulse
 
-2. Create a virtual environment:
+3. Create a virtual environment:
 
    Windows:
    python -m venv venv
@@ -155,7 +157,7 @@ Prerequisites:
    python3 -m venv venv
    source venv/bin/activate
 
-3. Install dependencies:
+4. Install dependencies:
 
    pip install --upgrade pip
    pip install -r requirements.txt
@@ -167,7 +169,7 @@ Prerequisites:
    pip install sentence-transformers networkx pyvis plotly
    pip install python-dotenv google-genai pytest
 
-4. Configure environment variables:
+5. Configure environment variables:
 
    Create a .env file in the project root and add the variables required
    by your implementation. For example:
@@ -176,11 +178,11 @@ Prerequisites:
 
    Do not commit the .env file or expose API keys in source code.
 
-5. Start the application:
+6. Start the application:
 
    streamlit run app.py
 
-6. Open the local URL displayed in the terminal by Streamlit.
+7. Open the local URL displayed in the terminal by Streamlit.
 
 
 HOW THE SYSTEM WORKS
